@@ -1,9 +1,0 @@
-{
-  "name": "sistema-secretaria",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "Secretaria de Administração · Painel de Gestão (São José do Egito)",
-  "scripts": { "dev": "node test/dev-server.mjs" },
-  "dependencies": { "@netlify/blobs": "^8.1.0" }
-}
