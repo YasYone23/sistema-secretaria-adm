@@ -19,11 +19,12 @@ const memStore = {
   },
   async delete(k) { mem.delete(k); },
 };
-let real;
+// Importante: o acesso ao Blobs é criado a cada chamada (não guardado em memória),
+// porque o token que o Netlify entrega a cada execução expira depois de um tempo.
 async function st() {
   if (process.env.SISTEMA_MEMORY) return memStore;
-  if (!real) { const { getStore } = await import('@netlify/blobs'); real = getStore({ name: NAME, consistency: 'strong' }); }
-  return real;
+  const { getStore } = await import('@netlify/blobs');
+  return getStore({ name: NAME, consistency: 'strong' });
 }
 export async function getJSON(key, def = null) {
   const r = await (await st()).getWithMetadata(key, { type: 'json' });
