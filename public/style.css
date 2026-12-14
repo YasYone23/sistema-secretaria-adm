@@ -313,8 +313,25 @@ td a .ic,.lnk .ic{width:15px;height:15px}
  .hi{width:100%}
  .cday>b em{display:none}.cp{white-space:normal;word-break:break-all}
 }
+.sth{margin:22px 0 10px;padding:9px 14px;background:linear-gradient(90deg,#0a4d33,#12794f);color:#fff;border-radius:10px;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:12px}.sth span{font-size:12px;font-weight:600;opacity:.85}
+.kps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0 0 12px}.kpi{border:1px solid #cfe3d6;border-left:4px solid #12794f;border-radius:8px;padding:7px 10px;background:#f6fbf8}.kpi small{display:block!important;text-align:left!important;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:#4b6455;font-weight:700}.kpi b{font-size:17px;color:#0a3d29}.kpi.kpa{border-left-color:#d9822b}.kpi.kpr{border-left-color:#c0392b}.kpi.kpr b{color:#c0392b}
+.sigs{display:none}
 @media print{
  @page{size:A4;margin:14mm}
+ .sigs{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:46px;text-align:center;font-size:12px}.sigs div{border-top:1px solid #000;padding-top:6px}
+ .ox{overflow:visible!important}.cd{overflow:visible!important}
+ #rpw table{width:100%;table-layout:auto;border-collapse:collapse;font-size:10.5px}
+ #rpw th,#rpw td{padding:5px 7px;white-space:normal;word-break:normal;overflow-wrap:break-word;vertical-align:top;border-bottom:1px solid #d5e2da}
+ #rpw th{text-transform:none;font-size:10px;white-space:nowrap}
+ #rpw tbody tr:nth-child(even) td,#rpw tr:nth-child(even) td{background:#fafcfb}
+ #rpw h4{font-size:12.5px;margin:12px 0 5px;color:#0a4d33;break-after:avoid;page-break-after:avoid}
+ #rpw .stor{break-before:page;page-break-before:always}
+ #rpw .pgb .stor:first-of-type,#rpw .rh+.mu+.stor{break-before:avoid;page-break-before:avoid}
+ .sth,.kpi{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .sth{margin:0 0 8px;font-size:15px}.kps{gap:6px}.kpi b{font-size:15px}
+ #rpw table,#rpw tr{break-inside:auto}#rpw tr,#rpw .kpi{break-inside:avoid;page-break-inside:avoid}
+ .rh{margin-bottom:8px}.rh .lgo{height:64px}
+
  aside,.masthead,.noprint,.pa,.menub,#toast,.xt{display:none!important}
  body{background:#fff!important;color:#000}.wrap{padding:0}main{display:block}
  .sheet{box-shadow:none;border-radius:0;padding:0;max-width:none;margin:0}
